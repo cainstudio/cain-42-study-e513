@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e513-blind-grammar-transfer-2026-12-01",
+  "seal": "OMEGA-000001512",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T03:39:57Z",
+  "sealed_merkle_root": "5a849dd432087cd82503ed66bd54100dbb55d882cccbdd909f3926fb6355e5a3",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]

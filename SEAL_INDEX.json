@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e513-blind-grammar-transfer-2026-12-01": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e513-blind-grammar-transfer-2026-12-01/",
+   "decision_id": "fd_462541eec63c425eacfe66f2",
+   "ip_flagged": 0,
+   "merkle_root": "5a849dd432087cd82503ed66bd54100dbb55d882cccbdd909f3926fb6355e5a3",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000001512",
+   "seal_number": 1512,
+   "sealed_at": "2026-12-01T03:39:57Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)"
+  }
+ }
+}
